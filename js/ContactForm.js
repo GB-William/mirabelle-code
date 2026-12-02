@@ -1,4 +1,4 @@
-// Sans JavaScript, le formulaire s'envoie normalement vers Formspree.
+// Sans JavaScript, le formulaire s'envoie normalement vers php/envoyer-contact.php.
 export default class ContactForm {
   #form;
   #validateur;
@@ -45,7 +45,7 @@ export default class ContactForm {
       this.#reussite();
     } catch {
       this.#afficherEtat(
-        "Votre message n'a pas pu être envoyé. Écrivez-moi à stevens.wrc@gmail.com ou appelez le 06 60 85 28 60.",
+        "Votre message n'a pas pu être envoyé. Écrivez-moi à contact@mirabellecode.fr ou appelez le 06 60 85 28 60.",
         'etat--erreur',
       );
     } finally {

@@ -7,6 +7,35 @@
   margin-inline: auto;
 }
 
+body:has(.page-erreur) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+body:has(.page-erreur) main {
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+body:has(.page-erreur) .page-erreur {
+  width: 100%;
+}
+
+.page-erreur__illustration {
+  width: min(100%, 26rem);
+  height: auto;
+  margin: 0 auto 2rem;
+}
+
+@media (min-width: 768px) {
+  .page-erreur__illustration {
+    width: 32rem;
+  }
+}
+
 .page-erreur .actions {
   justify-content: center;
 }

@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Contact et devis gratuit · Mirabelle Code, Metz</title>
@@ -53,7 +53,7 @@
 
     <section class="section" aria-label="Formulaire et coordonnées">
       <div class="conteneur contact">
-        <form class="formulaire" action="https://formspree.io/f/mljgbkel" method="POST" data-formulaire-contact>
+        <form class="formulaire" action="../php/envoyer-contact.php" method="POST" data-formulaire-contact>
           <p>Les champs marqués « obligatoire » doivent être remplis.</p>
 
           <div class="champ">
@@ -103,7 +103,7 @@
             <input id="site-web" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
           </div>
 
-          <p class="mention">Vos informations servent uniquement à répondre à votre demande. Elles sont transmises par le service Formspree, conservées 3 ans au maximum, et vous pouvez demander leur suppression à tout moment par mail. Détails dans les <a href="mentions-legales.html">mentions légales</a>.</p>
+          <p class="mention">Vos informations servent uniquement à répondre à votre demande. Elles me sont envoyées par mail depuis ce site, conservées 3 ans au maximum, et vous pouvez demander leur suppression à tout moment par mail. Détails dans les <a href="mentions-legales.html">mentions légales</a>.</p>
 
           <div class="etat" role="status" aria-live="polite" data-etat></div>
 
@@ -112,7 +112,7 @@
 
         <aside class="contact__infos" aria-labelledby="titre-direct">
           <h2 id="titre-direct">Me joindre directement</h2>
-          <p>Par mail : <a href="mailto:stevens.wrc@gmail.com">stevens.wrc@gmail.com</a></p>
+          <p>Par mail : <a href="mailto:contact@mirabellecode.fr">contact@mirabellecode.fr</a></p>
           <p>Par téléphone : <a href="tel:+33660852860">06 60 85 28 60</a></p>
           <p>Je me déplace à Metz et dans toute la Moselle, et je travaille aussi à distance, notamment avec le Luxembourg.</p>
         </aside>
@@ -129,7 +129,7 @@
       <div class="pied__bloc">
         <h2 class="pied__titre">Contact</h2>
         <ul class="pied__liste">
-          <li><a href="mailto:stevens.wrc@gmail.com">stevens.wrc@gmail.com</a></li>
+          <li><a href="mailto:contact@mirabellecode.fr">contact@mirabellecode.fr</a></li>
           <li><a href="tel:+33660852860">06 60 85 28 60</a></li>
         </ul>
       </div>

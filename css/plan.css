@@ -1,0 +1,31 @@
+.plan {
+  padding-left: 1.25rem;
+}
+
+.plan > li {
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+}
+
+.plan ul {
+  margin-top: 0.25rem;
+  padding-left: 1.25rem;
+  font-weight: 400;
+}
+
+.plan a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+@media (min-width: 768px) {
+  .plan {
+    columns: 2;
+    column-gap: 3rem;
+  }
+
+  .plan > li {
+    break-inside: avoid;
+  }
+}

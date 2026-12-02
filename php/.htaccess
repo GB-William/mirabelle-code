@@ -1,0 +1,3 @@
+<FilesMatch "^(?!envoyer-contact\.php$)">
+  Require all denied
+</FilesMatch>

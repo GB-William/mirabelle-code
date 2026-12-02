@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <defs>
+    <radialGradient id="chair" cx="0.38" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#FFD36B"/>
+      <stop offset="0.55" stop-color="#F4B223"/>
+      <stop offset="1" stop-color="#E08A12"/>
+    </radialGradient>
+    <style>
+      .trait { fill: none; stroke: #1C3446; stroke-linecap: round; stroke-linejoin: round; }
+      .plot { fill: #FBF7EC; stroke: #1C3446; stroke-width: 4; }
+      .etincelle { fill: none; stroke: #E08A12; stroke-width: 4; stroke-linecap: round; animation: clignote 1.6s ease-in-out infinite; }
+      .feuilles { transform-origin: 326px 42px; animation: balance 4s ease-in-out infinite; }
+      @keyframes clignote { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
+      @keyframes balance { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+      @media (prefers-reduced-motion: reduce) { .etincelle, .feuilles { animation: none; } }
+    </style>
+  </defs>
+
+  <path class="trait" stroke-width="38" d="M135 255 V45 L38 185 H175"/>
+  <path class="trait" stroke-width="38" d="M565 255 V45 L468 185 H605"/>
+
+  <path class="trait" stroke-width="6" d="M290 262 V286 H232"/>
+  <circle class="plot" cx="224" cy="286" r="8"/>
+  <path class="trait" stroke-width="6" d="M350 262 V286 H408"/>
+  <circle class="plot" cx="416" cy="286" r="8"/>
+  <path class="trait" stroke-width="6" d="M248 98 L222 72 H212"/>
+  <circle class="plot" cx="204" cy="72" r="8"/>
+
+  <path class="trait" stroke-width="6" d="M392 98 L410 80"/>
+  <path class="trait" stroke-width="6" d="M426 64 L432 58 H446"/>
+  <circle class="plot" cx="454" cy="58" r="8"/>
+  <path class="etincelle" d="M412 64 L418 72 M422 78 L430 80 M406 70 L404 60"/>
+
+  <circle cx="320" cy="165" r="100" fill="url(#chair)" stroke="#1C3446" stroke-width="7"/>
+  <path d="M332 70 C302 120 302 210 336 262" fill="none" stroke="#C77A12" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="282" cy="118" rx="22" ry="12" fill="#FFFFFF" opacity="0.45" transform="rotate(-35 282 118)"/>
+
+  <path class="trait" stroke-width="7" d="M322 66 C322 50 326 36 334 22"/>
+  <g class="feuilles">
+    <path d="M330 40 C300 18 270 24 256 42 C282 58 312 56 330 40 Z" fill="#3F7A34" stroke="#1C3446" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M334 34 C352 8 384 4 400 18 C380 42 352 46 334 34 Z" fill="#5A9A3C" stroke="#1C3446" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <path class="trait" stroke-width="10" d="M281 153 L261 175 L281 197"/>
+  <path class="trait" stroke-width="10" d="M310 202 L330 148"/>
+  <path class="trait" stroke-width="10" d="M359 153 L379 175 L359 197"/>
+</svg>
